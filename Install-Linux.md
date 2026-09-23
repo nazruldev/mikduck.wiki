@@ -1,25 +1,24 @@
-﻿# Install di Linux
+﻿# Install Linux
 
-## Pilih paket
+Panduan install mikduck di **Linux amd64**.
 
-Dari [Releases (Latest)](https://github.com/nazruldev/mikduck/releases/latest):
+## Unduh
 
-| File | Distro / cara |
-|------|----------------|
-| **`mikduck-*.AppImage`** | Hampir semua distro desktop amd64 — jalankan langsung |
-| **`mikduck_*_amd64.deb`** | Debian, Ubuntu, Linux Mint, Pop!_OS, dll. |
+Buka: https://github.com/nazruldev/mikduck/releases/latest
 
-Arsitektur: **amd64** (x86_64).
+Pilih salah satu:
+
+- **`mikduck-….AppImage`** — hampir semua distro desktop
+- **`mikduck_…_amd64.deb`** — Debian / Ubuntu / Mint / Pop!_OS
 
 ## Cara A — AppImage
 
 ```bash
-# unduh lalu:
 chmod +x mikduck-*.AppImage
 ./mikduck-*.AppImage
 ```
 
-### Jika AppImage gagal (FUSE)
+### Jika gagal (FUSE)
 
 Ubuntu / Debian:
 
@@ -28,23 +27,17 @@ sudo apt update
 sudo apt install -y libfuse2
 ```
 
-Atau ekstrak & jalankan (tanpa FUSE) jika tool AppImage mendukung `--appimage-extract` — tergantung bundling Electron.
+Lalu jalankan AppImage lagi.
 
-Opsional — daftarkan ke menu aplikasi: gunakan AppImageLauncher atau buat `.desktop` sendiri yang menunjuk ke path AppImage.
-
-## Cara B — Debian package (`.deb`)
+## Cara B — paket `.deb`
 
 ```bash
 sudo apt update
 sudo dpkg -i mikduck_*_amd64.deb
-sudo apt-get install -f   # jika ada dependency kurang
+sudo apt-get install -f
 ```
 
-Lalu jalankan dari menu aplikasi atau:
-
-```bash
-mikduck
-```
+Jalankan dari menu aplikasi atau perintah `mikduck`.
 
 ### Uninstall `.deb`
 
@@ -52,25 +45,24 @@ mikduck
 sudo apt remove mikduck
 ```
 
-## Firewall / SELinux
+## Setelah install
 
-Pastikan PC Linux boleh keluar ke IP MikroTik port API (default **8728/tcp**).
+1. Login aplikasi
+2. Hubungkan router — [Connect MikroTik](https://github.com/nazruldev/mikduck/wiki/Connect-MikroTik)
+3. Pastikan firewall mengizinkan keluar ke port API (default **8728/tcp**)
 
-## Update di Linux
+## Update
 
-- Unduh AppImage / `.deb` terbaru dari Releases, atau  
-- Ikuti prompt update di dalam app (channel Preference)
+Unduh AppImage / `.deb` terbaru dari Releases, atau ikuti update di dalam app.
 
-Untuk `.deb`, install ulang paket baru menimpa versi lama.
+## Wayland
 
-## Wayland / X11
-
-Electron biasanya berjalan di X11 atau via XWayland. Jika window kosong/crash di Wayland murni, coba sesi X11 atau set:
+Jika window kosong/crash, coba sesi X11 atau:
 
 ```bash
 ELECTRON_OZONE_PLATFORM_HINT=auto ./mikduck-*.AppImage
 ```
 
-## Masalah umum Linux
+## Masalah?
 
-Lihat [[Troubleshooting]].
+Lihat [Troubleshooting](https://github.com/nazruldev/mikduck/wiki/Troubleshooting)

@@ -1,53 +1,50 @@
-﻿# Install di Windows
+﻿# Install Windows
 
-## Pilih paket
+Panduan install mikduck di **Windows 10 / 11 (x64)**.
 
-Unduh dari [Releases (Latest)](https://github.com/nazruldev/mikduck/releases/latest):
+## Unduh
 
-| File | Kapan dipakai |
-|------|----------------|
-| **`mikduck-Setup-*.exe`** | Installer biasa (disarankan) — shortcut, uninstaller, update di tempat |
-| **`mikduck-Portable-*.exe`** | Tanpa install — cocok USB / PC tanpa hak admin |
+Buka: https://github.com/nazruldev/mikduck/releases/latest
 
-Hanya **versi terbaru** yang ditawarkan di website/app (sama seperti auto-update).
+Pilih salah satu:
+
+- **`mikduck-Setup-….exe`** — installer (disarankan)
+- **`mikduck-Portable-….exe`** — tanpa install
+
+Hanya versi terbaru yang ditawarkan (sama seperti auto-update di app).
 
 ## Cara A — Setup (disarankan)
 
-1. Buka halaman [Releases](https://github.com/nazruldev/mikduck/releases/latest)
-2. Unduh **`mikduck-Setup-….exe`**
-3. Jalankan file → ikuti wizard (Next / Install)
-4. Jika Windows SmartScreen muncul: **More info** → **Run anyway** (build belum signed / publisher baru)
-5. Buka **mikduck** dari Start Menu / desktop
+1. Unduh `mikduck-Setup-….exe`
+2. Jalankan → Next / Install
+3. Jika SmartScreen muncul: **More info** → **Run anyway**
+4. Buka **mikduck** dari Start Menu / desktop
 
 ### Uninstall
 
-- **Settings → Apps → mikduck → Uninstall**, atau  
-- Uninstaller di folder instalasi
+- Settings → Apps → mikduck → Uninstall  
+  atau uninstaller di folder instalasi
 
 ## Cara B — Portable
 
-1. Unduh **`mikduck-Portable-….exe`**
-2. Simpan di folder yang bisa ditulis (mis. `D:\Apps\mikduck\`)
-3. Double-click untuk menjalankan — **tidak** menulis ke Program Files
-4. Data/config ikut di area user data Electron (bukan selalu di samping exe)
+1. Unduh `mikduck-Portable-….exe`
+2. Simpan di folder yang bisa ditulis (contoh `D:\Apps\mikduck\`)
+3. Double-click untuk menjalankan
+4. Tidak menulis ke Program Files
 
-> Portable tetap butuh akses jaringan ke MikroTik.
+Portable tetap butuh jaringan ke MikroTik.
 
 ## Setelah install
 
-1. Login aplikasi (buat akun lokal pertama kali jika diminta)
-2. Tambah router — lihat [[Connect-MikroTik]]
-3. (Opsional) Settings → Preference → **Channel update** (`stable` / `beta` / …)
+1. Login aplikasi (buat akun lokal jika pertama kali)
+2. Tambah router — lihat [Connect MikroTik](https://github.com/nazruldev/mikduck/wiki/Connect-MikroTik)
+3. Opsional: Settings → Preference → Channel update (`stable` / `beta` / …)
 
-## Update di Windows
+## Update
 
-- App bisa cek update dari GitHub Releases (channel sesuai Preference)
-- Atau unduh Setup terbaru dari Releases lalu install di atas versi lama
+- Biarkan app cek update dari GitHub Releases, atau
+- Unduh Setup terbaru lalu install di atas versi lama
 
-## Microsoft Store
+## Masalah?
 
-Jika tersedia di Store, update mengikuti kebijakan Store. Build GitHub Releases tetap sumber utama open-source.
-
-## Masalah umum Windows
-
-Lihat [[Troubleshooting]].
+Lihat [Troubleshooting](https://github.com/nazruldev/mikduck/wiki/Troubleshooting)

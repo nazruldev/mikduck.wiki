@@ -1,29 +1,27 @@
-﻿# mikduck Wiki
+﻿# Home
 
-Dokumentasi instalasi & persyaratan sistem untuk **mikduck** — MikroTik Hotspot Manager.
+Dokumentasi instalasi **mikduck** — MikroTik Hotspot Manager.
 
-## Daftar isi
+## Halaman wiki
 
-- [[System-Requirements|System requirements]]
-- [[Install-Windows|Install di Windows]]
-- [[Install-Linux|Install di Linux]]
-- [[Connect-MikroTik|Hubungkan ke MikroTik]]
-- [[Update|Update & channel]]
-- [[Troubleshooting|Troubleshooting]]
+1. [System Requirements](https://github.com/nazruldev/mikduck/wiki/System-Requirements)
+2. [Install Windows](https://github.com/nazruldev/mikduck/wiki/Install-Windows)
+3. [Install Linux](https://github.com/nazruldev/mikduck/wiki/Install-Linux)
+4. [Connect MikroTik](https://github.com/nazruldev/mikduck/wiki/Connect-MikroTik)
+5. [Update](https://github.com/nazruldev/mikduck/wiki/Update)
+6. [Troubleshooting](https://github.com/nazruldev/mikduck/wiki/Troubleshooting)
 
 ## Unduhan
 
-Installer resmi: [GitHub Releases](https://github.com/nazruldev/mikduck/releases/latest)
-
-Website: [nazruldev.github.io/mikduck](https://nazruldev.github.io/mikduck/)
-
-Live demo (UI saja): [demo.html](https://nazruldev.github.io/mikduck/demo.html)
+- Releases: https://github.com/nazruldev/mikduck/releases/latest
+- Website: https://nazruldev.github.io/mikduck/
+- Live demo: https://nazruldev.github.io/mikduck/demo.html
 
 ## Mulai cepat
 
-1. Cek [[System-Requirements|system requirements]]
-2. Install [[Install-Windows|Windows]] atau [[Install-Linux|Linux]]
-3. [[Connect-MikroTik|Aktifkan API & hubungkan router]]
+1. Cek [System Requirements](https://github.com/nazruldev/mikduck/wiki/System-Requirements)
+2. Install [Windows](https://github.com/nazruldev/mikduck/wiki/Install-Windows) atau [Linux](https://github.com/nazruldev/mikduck/wiki/Install-Linux)
+3. [Hubungkan ke MikroTik](https://github.com/nazruldev/mikduck/wiki/Connect-MikroTik) (API port 8728)
 4. Generate voucher / pantau user aktif
 
 > Bukan produk resmi MikroTik.
